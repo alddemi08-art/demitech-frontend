@@ -35,7 +35,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-white font-semibold mb-4">Contact</h4>
-          <p className="text-sm text-gray-400">info@demitech.ph</p>
+          <p className="text-sm text-gray-400">alddemi08@gmail.com</p>
           <p className="text-sm text-gray-400">Philippines</p>
         </div>
       </div>

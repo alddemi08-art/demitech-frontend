@@ -58,7 +58,7 @@ export default function Contact() {
                 <span className="block text-gray-300 font-medium">
                   Email
                 </span>
-                info@demitech.ph
+                alddemi08@gmail.com
               </p>
 
               <p>
